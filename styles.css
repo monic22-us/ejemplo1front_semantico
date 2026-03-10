@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family:Helvetica;
+    font-size: 16px;
+    color: #333;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ancho{
+    max-width: 1200px;
+    margin: auto;
+    border: 1px solid #ccc;
+}
+
+.margen{
+    padding: 15px;
+}
+
+.centrar{
+    text-align: center;
+}
+.rojo{
+    color: red;
+}
+.btn_negro{
+    padding: 10px 30px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.contenedor_info{
+    border: 2px purple solid;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+.contenedor_website{
+    border: 2px blue solid;
+    width: 450px;
+}
+.contenedor_website h1{
+    font-size: 30px;
+    width: 450px;
+    line-height: 35px;
+}
+.contenedor_caracteristicas{
+    border: 2px green solid;
+    width: 550px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 50px;
+}
+.contenedor_caracteristicas article{
+    border: 2px orange solid;
+    padding: 10px;
+    width: 40%;
+    
+}
+
+.contenedor_caracteristicas h3{
+    padding: 20px 0px;
+}
+
+.contenedor_caracteristicas i{
+    font-size: 40px;
+    color: red;
+}
+
+
+/* Media Queries para tablet*/
+@media (max-width: 850px){
+
+    .contenedor_info{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .contenedor_website{
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenedor_website h1{
+        width: 100%;
+        font-size: 26px;
+    }
+
+    .contenedor_caracteristicas{
+        width: 100%;
+        gap: 30px;
+    }
+
+    .contenedor_caracteristicas article{
+        width: 45%;
+    }
+}
+
+
+/* Media Queries para celular*/
+@media (max-width: 480px){
+
+    body{
+        font-size: 14px;
+    }
+
+    .contenedor_info{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contenedor_website{
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenedor_website h1{
+        width: 100%;
+        font-size: 22px;
+        line-height: 28px;
+    }
+
+    .contenedor_caracteristicas{
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contenedor_caracteristicas article{
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenedor_caracteristicas i{
+        font-size: 35px;
+    }
+}
